@@ -1,0 +1,167 @@
+{
+  "raw_csv_sha256": "e13b8b95dfa065eea788ae4fd730029b5263d31b8f3e0863aeee59da6b30431e",
+  "raw_rows": 54385,
+  "dropped_degenerate_rows": [
+    {
+      "TF": "MEIS2",
+      "experiment": "FL.7.1.D3",
+      "SNP_ID": 4850,
+      "ref": "G",
+      "alt": "G",
+      "pval": 0.97376,
+      "Type": "Non-pbSNPs"
+    }
+  ],
+  "clean_tf_snp_pairs": 37566,
+  "globally_unique_snps": 27709,
+  "max_delta_iptm_consistency_error": 1.1102230246251565e-16,
+  "per_tf": {
+    "ELK3": {
+      "unique_pairs": 4927,
+      "pbSNPs_any": 278,
+      "pbSNPs_concordant": 241,
+      "Non_pbSNPs_all": 2231,
+      "Intermed_total": 2418,
+      "Intermed_pure": 1323,
+      "Ref_pref": 142,
+      "Alt_pref": 136,
+      "discordant_type_pairs": 1132
+    },
+    "ETV4": {
+      "unique_pairs": 9535,
+      "pbSNPs_any": 223,
+      "pbSNPs_concordant": 187,
+      "Non_pbSNPs_all": 6325,
+      "Intermed_total": 2987,
+      "Intermed_pure": 2326,
+      "Ref_pref": 112,
+      "Alt_pref": 111,
+      "discordant_type_pairs": 697
+    },
+    "MEIS2": {
+      "unique_pairs": 6493,
+      "pbSNPs_any": 303,
+      "pbSNPs_concordant": 250,
+      "Non_pbSNPs_all": 3451,
+      "Intermed_total": 2739,
+      "Intermed_pure": 2474,
+      "Ref_pref": 173,
+      "Alt_pref": 130,
+      "discordant_type_pairs": 318
+    },
+    "PAX5_DBD": {
+      "unique_pairs": 3513,
+      "pbSNPs_any": 236,
+      "pbSNPs_concordant": 236,
+      "Non_pbSNPs_all": 1005,
+      "Intermed_total": 2272,
+      "Intermed_pure": 2272,
+      "Ref_pref": 132,
+      "Alt_pref": 104,
+      "discordant_type_pairs": 0
+    },
+    "SF-1": {
+      "unique_pairs": 6605,
+      "pbSNPs_any": 231,
+      "pbSNPs_concordant": 120,
+      "Non_pbSNPs_all": 2849,
+      "Intermed_total": 3525,
+      "Intermed_pure": 2052,
+      "Ref_pref": 122,
+      "Alt_pref": 109,
+      "discordant_type_pairs": 1584
+    },
+    "SPIB": {
+      "unique_pairs": 6493,
+      "pbSNPs_any": 348,
+      "pbSNPs_concordant": 133,
+      "Non_pbSNPs_all": 3409,
+      "Intermed_total": 2736,
+      "Intermed_pure": 1162,
+      "Ref_pref": 163,
+      "Alt_pref": 185,
+      "discordant_type_pairs": 1789
+    }
+  },
+  "ets_overlap_unique_snps": {
+    "ELK3_ETV4": 2892,
+    "SPIB_ETV4": 2251,
+    "SPIB_ELK3": 2062,
+    "ALL_3_ETS": 1312,
+    "UNION_3_ETS": 15062
+  },
+  "jaspar_matrices": {
+    "MA0014.3": {
+      "name": "PAX5",
+      "species": [
+        "Homo sapiens"
+      ],
+      "type": "ChIP-seq",
+      "length": 12
+    },
+    "MA0014.4": {
+      "name": "PAX5",
+      "species": [
+        "Homo sapiens"
+      ],
+      "type": "ChIP-seq",
+      "length": 8
+    },
+    "MA0081.3": {
+      "name": "SPIB",
+      "species": [
+        "Homo sapiens"
+      ],
+      "type": "ChIP-seq",
+      "length": 13
+    },
+    "MA0759.3": {
+      "name": "ELK3",
+      "species": [
+        "Homo sapiens"
+      ],
+      "type": "CAP-SELEX",
+      "length": 9
+    },
+    "MA0764.4": {
+      "name": "ETV4",
+      "species": [
+        "Homo sapiens"
+      ],
+      "type": "CAP-SELEX",
+      "length": 9
+    },
+    "MA0774.1": {
+      "name": "MEIS2",
+      "species": [
+        "Homo sapiens"
+      ],
+      "type": "HT-SELEX",
+      "length": 8
+    },
+    "MA1540.2": {
+      "name": "NR5A1",
+      "species": [
+        "Mus musculus"
+      ],
+      "type": null,
+      "length": 17
+    },
+    "MA1540.3": {
+      "name": "Nr5a1",
+      "species": [
+        "Mus musculus"
+      ],
+      "type": null,
+      "length": 12
+    },
+    "MA1640.2": {
+      "name": "MEIS2",
+      "species": [
+        "Homo sapiens"
+      ],
+      "type": "ChIP-seq",
+      "length": 9
+    }
+  }
+}

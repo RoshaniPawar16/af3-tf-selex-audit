@@ -1,0 +1,221 @@
+{
+  "SPIB": {
+    "primary_motif": "MA0081.3",
+    "alt_motif": null,
+    "univariate_primary_pwm_delta": {
+      "pb_vs_nonpb_auroc": 0.7723,
+      "pb_vs_nonpb_auprc": 0.299,
+      "ref_vs_alt_auroc": 0.9812
+    },
+    "univariate_primary_pwm_top": {
+      "pb_vs_nonpb_auroc": 0.8995
+    },
+    "univariate_delta_ipTM": {
+      "pb_vs_nonpb_auroc": 0.6993,
+      "pb_vs_nonpb_auprc": 0.3022,
+      "ref_vs_alt_auroc": 0.8242
+    },
+    "univariate_top_ipTM": {
+      "pb_vs_nonpb_auroc": 0.737
+    },
+    "univariate_ddG_sym": {
+      "pb_vs_nonpb_auroc": 0.6269,
+      "pb_vs_nonpb_auprc": 0.2399,
+      "ref_vs_alt_auroc": 0.6946
+    },
+    "univariate_ddG_maxipTM": {
+      "pb_vs_nonpb_auroc": 0.6194,
+      "pb_vs_nonpb_auprc": 0.2449
+    },
+    "univariate_delta_Interface": {
+      "pb_vs_nonpb_auroc": 0.6419,
+      "pb_vs_nonpb_auprc": 0.1718,
+      "ref_vs_alt_auroc": 0.8116
+    }
+  },
+  "ELK3": {
+    "primary_motif": "MA0759.3",
+    "alt_motif": null,
+    "univariate_primary_pwm_delta": {
+      "pb_vs_nonpb_auroc": 0.908,
+      "pb_vs_nonpb_auprc": 0.5339,
+      "ref_vs_alt_auroc": 1.0
+    },
+    "univariate_primary_pwm_top": {
+      "pb_vs_nonpb_auroc": 0.9882
+    },
+    "univariate_delta_ipTM": {
+      "pb_vs_nonpb_auroc": 0.6629,
+      "pb_vs_nonpb_auprc": 0.2003,
+      "ref_vs_alt_auroc": 0.852
+    },
+    "univariate_top_ipTM": {
+      "pb_vs_nonpb_auroc": 0.8152
+    },
+    "univariate_ddG_sym": {
+      "pb_vs_nonpb_auroc": 0.7839,
+      "pb_vs_nonpb_auprc": 0.5652,
+      "ref_vs_alt_auroc": 0.9415
+    },
+    "univariate_ddG_maxipTM": {
+      "pb_vs_nonpb_auroc": 0.7412,
+      "pb_vs_nonpb_auprc": 0.4403
+    },
+    "univariate_delta_Interface": {
+      "pb_vs_nonpb_auroc": 0.689,
+      "pb_vs_nonpb_auprc": 0.2121,
+      "ref_vs_alt_auroc": 0.8025
+    }
+  },
+  "ETV4": {
+    "primary_motif": "MA0764.4",
+    "alt_motif": null,
+    "univariate_primary_pwm_delta": {
+      "pb_vs_nonpb_auroc": 0.7704,
+      "pb_vs_nonpb_auprc": 0.2154,
+      "ref_vs_alt_auroc": 0.8404
+    },
+    "univariate_primary_pwm_top": {
+      "pb_vs_nonpb_auroc": 0.7777
+    },
+    "univariate_delta_ipTM": {
+      "pb_vs_nonpb_auroc": 0.6994,
+      "pb_vs_nonpb_auprc": 0.0781,
+      "ref_vs_alt_auroc": 0.7908
+    },
+    "univariate_top_ipTM": {
+      "pb_vs_nonpb_auroc": 0.666
+    },
+    "univariate_ddG_sym": {
+      "pb_vs_nonpb_auroc": 0.6583,
+      "pb_vs_nonpb_auprc": 0.1463,
+      "ref_vs_alt_auroc": 0.7396
+    },
+    "univariate_ddG_maxipTM": {
+      "pb_vs_nonpb_auroc": 0.6915,
+      "pb_vs_nonpb_auprc": 0.1424
+    },
+    "univariate_delta_Interface": {
+      "pb_vs_nonpb_auroc": 0.659,
+      "pb_vs_nonpb_auprc": 0.0591,
+      "ref_vs_alt_auroc": 0.7434
+    }
+  },
+  "SF-1": {
+    "primary_motif": "MA1540.3",
+    "alt_motif": "MA1540.2",
+    "univariate_primary_pwm_delta": {
+      "pb_vs_nonpb_auroc": 0.9214,
+      "pb_vs_nonpb_auprc": 0.4171,
+      "ref_vs_alt_auroc": 0.9997
+    },
+    "univariate_primary_pwm_top": {
+      "pb_vs_nonpb_auroc": 0.9196
+    },
+    "univariate_delta_ipTM": {
+      "pb_vs_nonpb_auroc": 0.7393,
+      "pb_vs_nonpb_auprc": 0.1983,
+      "ref_vs_alt_auroc": 0.8529
+    },
+    "univariate_top_ipTM": {
+      "pb_vs_nonpb_auroc": 0.6344
+    },
+    "univariate_ddG_sym": {
+      "pb_vs_nonpb_auroc": 0.4807,
+      "pb_vs_nonpb_auprc": 0.1098,
+      "ref_vs_alt_auroc": 0.757
+    },
+    "univariate_ddG_maxipTM": {
+      "pb_vs_nonpb_auroc": 0.6724,
+      "pb_vs_nonpb_auprc": 0.2035
+    },
+    "univariate_delta_Interface": {
+      "pb_vs_nonpb_auroc": 0.5813,
+      "pb_vs_nonpb_auprc": 0.1019,
+      "ref_vs_alt_auroc": 0.7758
+    },
+    "univariate_alt_pwm_delta": {
+      "pb_vs_nonpb_auroc": 0.943,
+      "pb_vs_nonpb_auprc": 0.5364,
+      "ref_vs_alt_auroc": 0.9995
+    }
+  },
+  "PAX5_DBD": {
+    "primary_motif": "MA0014.4",
+    "alt_motif": "MA0014.3",
+    "univariate_primary_pwm_delta": {
+      "pb_vs_nonpb_auroc": 0.5724,
+      "pb_vs_nonpb_auprc": 0.2284,
+      "ref_vs_alt_auroc": 0.7724
+    },
+    "univariate_primary_pwm_top": {
+      "pb_vs_nonpb_auroc": 0.6385
+    },
+    "univariate_delta_ipTM": {
+      "pb_vs_nonpb_auroc": 0.5447,
+      "pb_vs_nonpb_auprc": 0.228,
+      "ref_vs_alt_auroc": 0.6679
+    },
+    "univariate_top_ipTM": {
+      "pb_vs_nonpb_auroc": 0.5921
+    },
+    "univariate_ddG_sym": {
+      "pb_vs_nonpb_auroc": 0.5313,
+      "pb_vs_nonpb_auprc": 0.2191,
+      "ref_vs_alt_auroc": 0.605
+    },
+    "univariate_ddG_maxipTM": {
+      "pb_vs_nonpb_auroc": 0.5503,
+      "pb_vs_nonpb_auprc": 0.2301
+    },
+    "univariate_delta_Interface": {
+      "pb_vs_nonpb_auroc": 0.5453,
+      "pb_vs_nonpb_auprc": 0.2127,
+      "ref_vs_alt_auroc": 0.6415
+    },
+    "univariate_alt_pwm_delta": {
+      "pb_vs_nonpb_auroc": 0.5984,
+      "pb_vs_nonpb_auprc": 0.2507,
+      "ref_vs_alt_auroc": 0.7607
+    }
+  },
+  "MEIS2": {
+    "primary_motif": "MA0774.1",
+    "alt_motif": "MA1640.2",
+    "univariate_primary_pwm_delta": {
+      "pb_vs_nonpb_auroc": 0.6665,
+      "pb_vs_nonpb_auprc": 0.1811,
+      "ref_vs_alt_auroc": 0.7461
+    },
+    "univariate_primary_pwm_top": {
+      "pb_vs_nonpb_auroc": 0.6796
+    },
+    "univariate_delta_ipTM": {
+      "pb_vs_nonpb_auroc": 0.6162,
+      "pb_vs_nonpb_auprc": 0.1204,
+      "ref_vs_alt_auroc": 0.5418
+    },
+    "univariate_top_ipTM": {
+      "pb_vs_nonpb_auroc": 0.4951
+    },
+    "univariate_ddG_sym": {
+      "pb_vs_nonpb_auroc": 0.5043,
+      "pb_vs_nonpb_auprc": 0.0882,
+      "ref_vs_alt_auroc": 0.6949
+    },
+    "univariate_ddG_maxipTM": {
+      "pb_vs_nonpb_auroc": 0.5449,
+      "pb_vs_nonpb_auprc": 0.0938
+    },
+    "univariate_delta_Interface": {
+      "pb_vs_nonpb_auroc": 0.5417,
+      "pb_vs_nonpb_auprc": 0.0894,
+      "ref_vs_alt_auroc": 0.5444
+    },
+    "univariate_alt_pwm_delta": {
+      "pb_vs_nonpb_auroc": 0.4711,
+      "pb_vs_nonpb_auprc": 0.0739,
+      "ref_vs_alt_auroc": 0.4171
+    }
+  }
+}

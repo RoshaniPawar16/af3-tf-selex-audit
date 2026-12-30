@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/*.npz
+results/03_oof_predictions.csv
