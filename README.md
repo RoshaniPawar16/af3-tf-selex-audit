@@ -22,7 +22,7 @@ Before running any comparisons, checking the raw table (`Sequences_scores_metric
 - **Shared variants across related TFs:** Variant IDs restart at 1 inside each TF. Matching by DNA sequence shows 27,709 unique variants overall; the three related ETS proteins (`ELK3`, `ETV4`, `SPIB`) share 1,312 variants across all three (28% overlap across the trio). Any combined evaluation or cross-TF test therefore has to keep shared variants strictly separated between training and testing.
 - **Borderline variants are included:** 16,677 unique TF-variant pairs have intermediate experimental p-values (`0.01 <= p <= 0.5`), which lets us check whether scores behave smoothly between clear hits and neutral variants.
 
-## What we found
+## What I found
 
 ### 1. Simple DNA motifs already explain most of the signal
 
@@ -37,11 +37,11 @@ On harder proteins where simple motifs struggle (`PAX5`, `MEIS2`), current struc
 
 On neutral variants (`p > 0.5`) where the TF does not care which DNA letter is present, raw FoldX `ddG_sym` still averages `+1.39 kcal/mol` whenever a `G` or `C` changes to `A` or `T`, and `-1.41 kcal/mol` in the opposite direction (`+0.05` for GC-neutral changes). This reflects the basic chemistry of DNA itself: a G-C base pair forms three hydrogen bonds while an A-T pair forms two.
 
-Because human variants mutate `G/C -> A/T` about 1.65x more often than `A/T -> G/C`, raw FoldX appears systematically biased toward the reference allele. Across all 6 TFs, it is 12 to 29 percentage points more accurate on reference-preferring variants than on alternative-preferring ones—dropping below 50% (worse than a coin flip) on alternative-preferring variants for `ETV4` and `SPIB`. AlphaFold 3 `delta_ipTM` does not show this bias. Subtracting the average shift for each base-change type (estimated strictly on training data) removes most of the asymmetry—lifting `ETV4` alternative-allele accuracy from 43% to 80% and `SPIB` from 43% to 77%—and allows FoldX to generalize better than AlphaFold 3 to unseen TFs (0.840 vs 0.751 AUROC on predicting binding direction).
+Because human variants mutate `G/C -> A/T` about 1.65x more often than `A/T -> G/C`, raw FoldX appears systematically biased toward the reference allele. Across all 6 TFs, it is 12 to 29 percentage points more accurate on reference-preferring variants than on alternative-preferring ones, dropping below 50% (worse than a coin flip) on alternative-preferring variants for `ETV4` and `SPIB`. AlphaFold 3 `delta_ipTM` does not show this bias. Subtracting the average shift for each base-change type (estimated strictly on training data) removes most of the asymmetry, lifting `ETV4` alternative-allele accuracy from 43% to 80% and `SPIB` from 43% to 77%, and allows FoldX to generalize better than AlphaFold 3 to unseen TFs (0.840 vs 0.751 AUROC on predicting binding direction).
 
 ### 3. Model disagreement flags harder variants, but naive abstention rules fail
 
-When predicting binding direction (`Ref` vs `Alt`) on an unseen TF (with shared variants excluded), AlphaFold 3 and FoldX agree in direction on 71% of variants with a 17.3% error rate, versus a 40.0% error rate when they disagree—over twice as many mistakes.
+When predicting binding direction (`Ref` vs `Alt`) on an unseen TF (with shared variants excluded), AlphaFold 3 and FoldX agree in direction on 71% of variants with a 17.3% error rate, versus a 40.0% error rate when they disagree (over twice as many mistakes).
 
 However, turning disagreement directly into an abstention rule ("only keep predictions where the two models output similar probabilities") performs *worse* than simply trusting a combined model's own confidence (risk-coverage AURC 0.261 vs 0.132, lower is better). The reason is intuitive: if both models are completely unsure (both predicting ~50/50), their outputs look identical, so a naive agreement rule treats mutual guesswork as high confidence. Combining confidence with agreement ties plain confidence (0.130 vs 0.132). On the imbalanced hit-vs-neutral task, raw agreement only looks better because it mostly keeps easy neutral variants.
 
